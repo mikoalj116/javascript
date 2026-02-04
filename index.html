@@ -1,0 +1,23 @@
+<html lang="PL">
+    <head>
+        <meta charset="UTF-8">
+        <link href="style.css" rel="stylesheet">
+</head>
+    <body>
+        <input type="TEXT" id="pole" alt="tekst" >
+        <input type="submit" value="sprawdz" onclick="sprawdz()" alt="check">
+
+        <div id="wynik" alt="diw"></div>
+        <script type="text/javascript">
+function sprawdz()
+{
+let liczba = document.getElementById("pole").value;
+if(liczba>0) document.getElementById("wynik").innerHTML="dodatnia";
+else if(liczba<0) document.getElementById("wynik").innerHTML="ujemna";
+else if(liczba=="") document.getElementById("wynik").innerHTML="wpisz cos";
+else if(liczba==0) document.getElementById("wynik").innerHTML="zero";
+else document.getElementById("wynik").innerHTML="to nie jest liczba";
+}
+        </script>
+    </body>
+</html>
